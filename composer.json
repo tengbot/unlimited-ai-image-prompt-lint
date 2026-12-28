@@ -1,0 +1,16 @@
+{
+  "name": "tengbot/unlimited-ai-image-prompt-lint",
+  "description": "Lightweight PHP linter for commercial 1K AI image prompts (length, aspect-ratio tokens, negative-word checks).",
+  "type": "library",
+  "license": "MIT",
+  "homepage": "https://unlimitedaiimage.com/",
+  "keywords": ["ai-image", "prompt", "linter", "php", "unlimited-ai-image"],
+  "autoload": {
+    "psr-4": {
+      "Tengbot\\PromptLint\\": "src/"
+    }
+  },
+  "require": {
+    "php": ">=8.0"
+  }
+}
